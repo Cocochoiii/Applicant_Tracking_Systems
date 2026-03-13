@@ -1,0 +1,28 @@
+{
+  "match_percentage": 78,
+  "matched_keywords": [
+    "python",
+    "sql",
+    "docker",
+    "api"
+  ],
+  "missing_keywords": [
+    "kubernetes",
+    "aws",
+    "ci/cd"
+  ],
+  "strengths": [
+    "Strong backend development foundation",
+    "Relevant API and database experience"
+  ],
+  "risks": [
+    "Missing explicit cloud platform delivery examples"
+  ],
+  "summary_feedback": "Your resume aligns well on backend fundamentals but needs stronger cloud and deployment signals.",
+  "improved_profile_summary": "Backend-focused software engineer with hands-on experience building Python APIs and data-driven services. Proficient in SQL, containerization, and collaborative product delivery in agile teams. Expanding cloud-native capabilities with emphasis on AWS services, CI/CD pipelines, and scalable system design. Committed to building reliable, maintainable solutions that align with business goals.",
+  "next_actions": [
+    "Add at least one project that demonstrates AWS deployment",
+    "Include CI/CD tooling used in projects",
+    "Highlight measurable impact for recent backend work"
+  ]
+}
